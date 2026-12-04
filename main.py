@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Copy entry.png to /output/entry.png.
 
 Deterministic, no network, no arguments. The entry image is rendered
