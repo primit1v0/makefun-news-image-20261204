@@ -1,55 +1,55 @@
-# One Picture of Friday — the World on 4 December 2026
+# Friday 4 December 2026 — the Whole World in One Picture
 
 [![Bounty status](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
 [![Our standing](https://make.fun/badge/news-image-20261204/primit1v0/makefun-news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
 [![Prize on the line](https://make.fun/badge/news-image-20261204/primit1v0/makefun-news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
-An entry for the [make.fun news-image bounty of 4 December 2026](https://make.fun/bounty/news-image-20261204): a single front page that sums up the day's world news at a glance.
+This is an entry for the make.fun news-image bounty of 4 December 2026: one front page that tells the day's world news at a glance. The brief asks for a single image summing up the day, and this page answers with 29 dated stories from 10 regions, 13 drawn scenes, a world map with numbered pins, a list of the stories that did not get a picture, and a footer that says how solid each item is.
 
-The page packs **29 stories from 10 regions** into one 1024×1024 image, with **13 hand-drawn scenes** — three large hero scenes up top and ten smaller story cards below — plus a world map with numbered pins, a numbered list of the remaining stories, a date check that weeds out look-alike stories from other days, and a footer explaining how sure we are about each item. Every story is dated honestly on the page itself.
+Three large hero scenes lead the page, ten smaller cards follow, and the numbers strip up top is tied to the pictured stories, so the figures on it are Friday's own. Every story carries an honest date on the page.
 
-Version 3 fixes the two flaws of the previous entry and adds Friday's own news: every "also" story now names its real outlet, and three stories that broke on Friday itself join the page — the US November jobs report (13:30 UTC), John Bolton's sentencing, and England's record flu admissions — marked with a TODAY badge, alongside the chess Game 9 and the Russia envoy summons. The numbers strip now carries Friday figures tied to pictured stories.
+This third version repairs what the second one got wrong and brings in the news that broke on Friday itself. Every item in the "also" list now credits the outlet that actually reported it, and three Friday stories join the page with a TODAY badge: the US November jobs report (released 13:30 UTC), the sentencing of John Bolton, and the record flu admissions in England — next to the chess Game 9 and the summoning of the Russian envoy.
 
 ## How it runs
 
-`main.py` does one simple job: it takes the finished `entry.png` sitting next to it and places an exact copy at `/output/entry.png`. No network, no randomness — run it twice and you get the same bytes twice.
+Run `main.py` and it drops an exact copy of the finished `entry.png` at `/output/entry.png`. It needs no network and nothing random: the same input always yields the same bytes.
 
 ## Where each story comes from
 
-1. Tanker said to strike a mine in the Strait of Hormuz — Reuters / ASEAN Now
-2. Kyiv marks a day of mourning for its dead — UA4 News / Weltpuls
-3. Kim Jong Un comes home at dawn after his China visit — Reuters / Korea JoongAng Daily
-4. Sydney endures its warmest night in almost a decade — Weatherzone / Sydney Dispatch
-5. Sindarov stands one step from the chess crown — Ferz / Borvo News
-6. Italy grinds to a halt in a nationwide general strike — Pollar News / Florence Daily News
-7. First Gaza stabilisation troops due within sixty days — SRN News / Military.com
-8. A kindergarten is struck in Sudan's Kalogi — AP / Muslim News
-9. Importers seek thirty-one billion dollars in tariff refunds — Newsmax / KLSE Screener
-10. England's flu beds hit a record for early December — The Times / UKHSA
-11. Bolton gets six months for classified files — CNN / USA Today
-12. Ethiopia clears the path for President Abiy — BBC / News Central TV
-13. US sheds jobs in November; jobless rate falls to 4.0% — Reuters / Investopedia
-14. Nobel Peace Prize chair ousted in a 125-year first — CNN / USA Today
-15. A magnitude 5.5 quake shakes central Turkey — Reuters / ChinaView
-16. Indonesia claims a two-hundred-billion-dollar rare-earth find — Reuters
-17. The UAE walks away from the Sudan Quad — UAE MoFA / Reuters
-18. Senate Democrats move to defund the Iran war — Sen. Kaine / Military.com
+1. A tanker is reported to have hit a mine in the Strait of Hormuz — Reuters / ASEAN Now
+2. Kyiv holds a day of mourning for its dead — UA4 News / Weltpuls
+3. Kim Jong Un returns home at dawn after visiting China — Reuters / Korea JoongAng Daily
+4. Sydney sweats through its warmest night in almost a decade — Weatherzone / Sydney Dispatch
+5. Sindarov moves within one win of the chess crown — Ferz / Borvo News
+6. A nationwide general strike brings Italy to a standstill — Pollar News / Florence Daily News
+7. The first Gaza stabilisation troops are due within sixty days — SRN News / Military.com
+8. A kindergarten is hit in Sudan's Kalogi — AP / Muslim News
+9. Importers chase thirty-one billion dollars in tariff refunds — Newsmax / KLSE Screener
+10. Flu beds in England reach a record for early December — The Times / UKHSA
+11. Bolton is sentenced to six months over classified files — CNN / USA Today
+12. Ethiopia opens the way for President Abiy — BBC / News Central TV
+13. The US loses jobs in November while unemployment falls to 4.0% — Reuters / Investopedia
+14. The Nobel Peace Prize chair is removed in a 125-year first — CNN / USA Today
+15. A magnitude 5.5 earthquake shakes central Turkey — Reuters / ChinaView
+16. Indonesia announces a two-hundred-billion-dollar rare-earth find — Reuters
+17. The UAE steps away from the Sudan Quad — UAE MoFA / Reuters
+18. Senate Democrats act to cut off funding for an Iran war — Sen. Kaine / Military.com
 19. The UN warns of famine and a $2.8bn funding gap — AP / UN News
-20. The UN condemns a drone hit on a Darfur aid house — UN / Al Jazeera
-21. Athens plans a thousand-person underground shelter — AFP
-22. González returns from exile after 27 months — AP / LaPresse
-23. Russia summons the British and French envoys — Reuters
-24. Hasina puts off her return home — ANI / Reuters
-25. Cubans scavenge cargo from a sunken ship — AP
-26. White lion cubs steal the show at Peshawar Zoo — Africanews
-27. The Taliban deny erasing women's names — BBC / The Media Line
-28. France charges an ex-Assad adviser over the 2013 sarin attacks — Reuters
-29. Eisenkot seals pacts, still short of a majority — Reuters
+20. The UN condemns a drone strike on a Darfur aid house — UN / Al Jazeera
+21. Athens plans an underground shelter for a thousand people — AFP
+22. González comes home from exile after 27 months — AP / LaPresse
+23. Russia calls in the British and French envoys — Reuters
+24. Hasina delays her return home — ANI / Reuters
+25. Cubans pick cargo from a sunken ship — AP
+26. White lion cubs win the crowds at Peshawar Zoo — Africanews
+27. The Taliban deny wiping women's names away — BBC / The Media Line
+28. France charges a former Assad adviser over the 2013 sarin attacks — Reuters
+29. Eisenkot closes pacts but stays short of a majority — Reuters
 
 ## License
 
-MIT — see `LICENSE`.
+Released under the MIT license — the full text lives in `LICENSE`.
 
 ## A note on dates
 
-Several big stories that filled Friday's papers actually happened on Thursday 3 December — the Kyiv mall strike, the Nepal death toll, India's women's quota bill, the strongest El Niño warning since 1950, and more. They are not presented here as Friday events; where one of them shapes a Friday story (Kyiv's day of mourning, for instance), the picture says so. Two widely shared claims were left out entirely after checking: the "47 children killed" figure belongs to a December 2025 attack, and the US Supreme Court tariff ruling dates from February 2026. A COVID subvariant story was also left out: the WHO listing it cites dates from 19 November, not December.
+A lot of what filled Friday's papers actually happened on Thursday 3 December: the Kyiv mall strike, the Nepal death toll, India's women's quota bill, the strongest El Niño warning since 1950, and more. None of those is dressed up here as a Friday event; where one of them shapes a Friday story — Kyiv's day of mourning, for example — the picture says so. Two widely shared claims were dropped after checking: the "47 children killed" figure comes from a December 2025 attack, and the US Supreme Court tariff ruling is from February 2026. A COVID subvariant story was dropped too: the WHO listing behind it is dated 19 November, not December.
